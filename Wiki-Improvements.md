@@ -12,6 +12,8 @@ I made a list of the 3 people who I want to steal ideas from on how to improve m
 
 # Student ideas
 
+Looking at the work of other students can expose me to different approaches, perspectives, and solutions to problems. This exposure can broaden my understanding and enhance my creativity. 
+
 ## Gita
 [Gita's wiki](https://github.com/gitazeinstra/the-client-website/wiki)
 

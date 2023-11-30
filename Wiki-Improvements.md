@@ -12,9 +12,11 @@ I made a list of the 3 people who I want to steal ideas from on how to improve m
 
 # Student ideas
 
-## Kita
+## Gita
+[Gita's wiki](https://github.com/gitazeinstra/)
 
 ## Jesse
+[Jesse's wiki](https://github.com/OvenMagnetron/)
 
 ## Christopher
-
+[Christopher's wiki](https://github.com/christoph3r3w/)

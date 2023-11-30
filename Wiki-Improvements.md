@@ -29,8 +29,8 @@ Example: [MP4 video Gita](https://github.com/gitazeinstra/the-client-website/wik
 
 I  will definitely be using this feature in the future, because I think it's very handy.
 
-## Patrick
-[Jesse's wiki](https://github.com/OvenMagnetron/)
+## Danique
+[Wireflow Danique](https://github.com/xxdaniquee/look-and-feel-corporate-identity/wiki/2.-Ontwerpen)
 
 ## Christopher
 [Christopher's wiki](https://github.com/christoph3r3w/)

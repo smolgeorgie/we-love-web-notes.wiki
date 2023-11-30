@@ -15,6 +15,10 @@ I made a list of the 3 people who I want to steal ideas from on how to improve m
 ## Gita
 [Gita's wiki](https://github.com/gitazeinstra/the-client-website/wiki)
 
+I've found one interesting things in Gita's wiki which is her mp4 file that she uses to demonstrate how her website works and looks, instead of using multiple photo's just to show every single feature. 
+
+Example: [MP4 video Gita](https://github.com/gitazeinstra/the-client-website/wiki/🛠%EF%B8%8F-Bouwen#navbar-styling) 
+
 ## Jesse
 [Jesse's wiki](https://github.com/OvenMagnetron/)
 

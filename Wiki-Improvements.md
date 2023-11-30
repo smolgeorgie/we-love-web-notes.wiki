@@ -38,6 +38,8 @@ Example: [Wireflow Danique](https://github.com/xxdaniquee/look-and-feel-corporat
 
 ### CSS
 
+I like how Danique uses her commentary for css code seperation. I think this gives more clearance of her code overall and makes it easier to find where that part of your CSS is. 
+
 Example: [CSS commentary Danique](https://github.com/xxdaniquee/look-and-feel-corporate-identity/blob/cc7899bd4bf5d16291f9d2377d66535505721d41/styles/main.css#L234-L239)
 
 ## Christopher

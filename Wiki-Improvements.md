@@ -30,6 +30,10 @@ Example: [MP4 video Gita](https://github.com/gitazeinstra/the-client-website/wik
 I  will definitely be using this feature in the future, because I think it's very handy.
 
 ## Danique
+
+### Wiki/Design
+Danique demonstrates how she draws and uses her wireflow at first in her design process. It looks very clean and structured in my opinion. She uses her wireflow and actual design side by side which makes it easier to visualize. I will be taking notes from how she sketches her wireflows and try to improve that part of my process
+
 [Wireflow Danique](https://github.com/xxdaniquee/look-and-feel-corporate-identity/wiki/2.-Ontwerpen)
 
 ## Christopher

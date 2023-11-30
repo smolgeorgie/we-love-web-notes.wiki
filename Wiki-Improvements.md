@@ -15,7 +15,13 @@ I made a list of the 3 people who I want to steal ideas from on how to improve m
 ## Gita
 [Gita's wiki](https://github.com/gitazeinstra/the-client-website/wiki)
 
-I've found one interesting things in Gita's wiki which is her mp4 file that she uses to demonstrate how her website works and looks, instead of using multiple photo's just to show every single feature. 
+### Html
+I caught my eye on a part of Gita's code, where she uses a blockquote element. It is used to indicate the quotation of a large section of text from another source. I have not seen this one yet, so it's very interesting to see how it works and that it's possible to use somewhere in the future.
+
+[blockquote html](https://github.com/gitazeinstra/the-client-website/blob/6dc18215419ce7b0f8ec8c5f91b666d0b6910cff/index.html#L169)
+
+### Documentation
+I've found one interesting things in Gita's wiki documentation which is her mp4 file that she uses to demonstrate how her website works and looks, instead of using multiple photo's just to show every single feature. 
 
 Example: [MP4 video Gita](https://github.com/gitazeinstra/the-client-website/wiki/🛠%EF%B8%8F-Bouwen#navbar-styling) 
 

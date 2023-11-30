@@ -36,5 +36,7 @@ Danique demonstrates how she draws and uses her wireflow at first in her design 
 
 Example: [Wireflow Danique](https://github.com/xxdaniquee/look-and-feel-corporate-identity/wiki/2.-Ontwerpen)
 
+[CSS commentary Danique](https://github.com/xxdaniquee/look-and-feel-corporate-identity/blob/cc7899bd4bf5d16291f9d2377d66535505721d41/styles/main.css#L234-L239)
+
 ## Christopher
 [Christopher's wiki](https://github.com/christoph3r3w/)

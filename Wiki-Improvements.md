@@ -13,7 +13,7 @@ I made a list of the 3 people who I want to steal ideas from on how to improve m
 # Student ideas
 
 ## Gita
-[Gita's wiki](https://github.com/gitazeinstra/)
+[Gita's wiki](https://github.com/gitazeinstra/the-client-website/wiki)
 
 ## Jesse
 [Jesse's wiki](https://github.com/OvenMagnetron/)

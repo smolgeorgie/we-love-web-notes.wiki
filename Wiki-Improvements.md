@@ -20,7 +20,7 @@ Looking at the work of other students can expose me to different approaches, per
 ### Html
 I caught my eye on a part of Gita's code, where she uses a blockquote element. It is used to indicate the quotation of a large section of text from another source. I have not seen this one yet, so it's very interesting to see how it works and that it's possible to use somewhere in the future.
 
-Example code: [blockquote Gita](https://github.com/gitazeinstra/the-client-website/blob/6dc18215419ce7b0f8ec8c5f91b666d0b6910cff/index.html#L169)
+Example code: [Blockquote Gita](https://github.com/gitazeinstra/the-client-website/blob/6dc18215419ce7b0f8ec8c5f91b666d0b6910cff/index.html#L169)
 
 ### Documentation
 I've found one interesting things in Gita's wiki documentation which is her mp4 file that she uses to demonstrate how her website works and looks, instead of using multiple photo's just to show every single feature. 
@@ -34,7 +34,7 @@ I  will definitely be using this feature in the future, because I think it's ver
 ### Wiki/Design
 Danique demonstrates how she draws and uses her wireflow at first in her design process. It looks very clean and structured in my opinion. She uses her wireflow and actual design side by side which makes it easier to visualize. I will be taking notes from how she sketches her wireflows and try to improve that part of my process
 
-[Wireflow Danique](https://github.com/xxdaniquee/look-and-feel-corporate-identity/wiki/2.-Ontwerpen)
+Example: [Wireflow Danique](https://github.com/xxdaniquee/look-and-feel-corporate-identity/wiki/2.-Ontwerpen)
 
 ## Christopher
 [Christopher's wiki](https://github.com/christoph3r3w/)

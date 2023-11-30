@@ -38,9 +38,16 @@ Example: [Wireflow Danique](https://github.com/xxdaniquee/look-and-feel-corporat
 
 ### CSS
 
-I like how Danique uses her commentary for css code seperation. I think this gives more clearance of her code overall and makes it easier to find where that part of your CSS is. 
+I like how Danique uses her commentary for css code seperation. I think this gives more clearance of her code overall and makes it easier to find where that part of her CSS is. 
 
 Example: [CSS commentary Danique](https://github.com/xxdaniquee/look-and-feel-corporate-identity/blob/cc7899bd4bf5d16291f9d2377d66535505721d41/styles/main.css#L234-L239)
 
 ## Christopher
-[Christopher's wiki](https://github.com/christoph3r3w/)
+[Christopher's wiki](https://github.com/christoph3r3w/look-and-feel-corporate-identity)
+
+### CSS
+The way Christopher uses his CSS is incredibly challenging and it gives me a ton of inspiration. He uses webkits to improve his CSS and uses a lot of margins to set his lay-out. 
+
+Example: [Webkit CSS Chris](https://github.com/christoph3r3w/MiddenWest-client-website/blob/4c6e199e5dfd406db4f816b53845d1bd3cb94999/styles/styles.css#L133-L138)
+
+

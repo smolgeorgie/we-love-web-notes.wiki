@@ -54,4 +54,8 @@ Example: [Webkit CSS Chris](https://github.com/christoph3r3w/MiddenWest-client-w
 
 The first thing I had seen from Chris's documentation is the way how he names his titles and subtitles. They're structured and clear. You can see exactly what what is. Also the way he links his permalinks, midsentence and overflowing. 
 
+# What do I do that others don't?
+
+I use the English language for documentation, but thats for a very different reason. What I do notice is that I'm one of the few students that uses flexbox instead of grid. And that I'm very detailed in my documentation, which is lacking in others (most of them). 
+
 

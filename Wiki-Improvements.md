@@ -50,4 +50,8 @@ The way Christopher uses his CSS is incredibly challenging and it gives me a ton
 
 Example: [Webkit CSS Chris](https://github.com/christoph3r3w/MiddenWest-client-website/blob/4c6e199e5dfd406db4f816b53845d1bd3cb94999/styles/styles.css#L133-L138)
 
+### Documentation
+
+The first thing I had seen from Chris's documentation is the way how he names his titles and subtitles. They're structured and clear. You can see exactly what what is. Also the way he links his permalinks, midsentence and overflowing. 
+
 

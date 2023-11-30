@@ -25,7 +25,7 @@ I've found one interesting things in Gita's wiki documentation which is her mp4 
 
 Example: [MP4 video Gita](https://github.com/gitazeinstra/the-client-website/wiki/🛠%EF%B8%8F-Bouwen#navbar-styling) 
 
-I  will definitely be using this feature in the future, because I think it's very handy to use. 
+I  will definitely be using this feature in the future, because I think it's very handy.
 
 ## Jesse
 [Jesse's wiki](https://github.com/OvenMagnetron/)
